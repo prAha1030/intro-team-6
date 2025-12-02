@@ -1,67 +1,54 @@
 {
-  "id": "member3",
-  "name": "박디자인",
-  "subName": "UI/UX 디자이너",
+  "id": "soomin0209",
+  "name": "김수민",
+  "subName": "백엔드 개발자",
   "profileImage": "image/profile_image.png",
   "introduction": {
-    "quote": "사용자를 이해하는\nUI/UX 디자이너입니다.",
-    "detail": "사용자 경험을 최우선으로 생각하며 직관적이고 아름다운 인터페이스를 디자인합니다. 사용자 리서치와 프로토타이핑을 통해 문제를 해결하고, 개발팀과의 협업을 통해 아이디어를 실현합니다."
+    "quote": "안정적인 서버를 구축하는\n백엔드 개발자입니다.",
+    "detail": "Java와 Spring 기반의 백엔드 개발 역량을 집중적으로 쌓고 있으며, 안정적인 서버 구축을 바탕으로 사용자 경험을 뒷받침하는 서비스를 만드는 개발자로 성장하고 있습니다."
   },
   "info": {
-    "description": "Figma와 Adobe XD를 활용하여 UI/UX 디자인을 하고 있습니다.",
-    "birthday": "1999.11.08",
-    "location": "서울시 마포구",
-    "email": "member3@example.com",
-    "phone": "010-3333-3333"
+    "description": "Java Spring 기반으로 안정적인 백엔드 서비스를 개발하고 있습니다.",
+    "birthday": "2001.02.09",
+    "location": "경기도 가평군",
+    "email": "soomin_0209@naver.com",
+    "phone": "010-2951-2792"
   },
   "strengths": [
-    "창의성",
-    "통찰력",
-    "의사소통"
+    "의사소통",
+    "문제해결",
+    "빠른 일처리"
   ],
   "skills": [
-    { "name": "Figma", "progress": 95 },
-    { "name": "Adobe XD", "progress": 90 },
-    { "name": "Photoshop", "progress": 85 },
-    { "name": "Illustrator", "progress": 80 },
-    { "name": "HTML/CSS", "progress": 60 }
+    { "name": "Java", "progress": 70 },
+    { "name": "C", "progress": 50 },
+    { "name": "Python", "progress": 30 },
+    { "name": "MySQL", "progress": 50 }
   ],
   "licenses": [
-    "GTQ 1급"
+    "정보처리기사",
+    "SQLD", "ADsP"
   ],
   "education": [
     {
-      "name": "스파르타 고등학교",
-      "period": "2015.03.02 ~ 2018.02.14",
-      "location": "서울시 마포구"
+      "name": "숙명여자고등학교",
+      "period": "2017.03.02 ~ 2020.02.12",
+      "location": "서울시 강남구"
     },
     {
-      "name": "스파르타 대학교",
-      "period": "2018.03.02 ~ 2022.02.20",
-      "gpa": "4.2",
-      "location": "서울시 마포구"
+      "name": "강원대학교",
+      "period": "2021.03.02 ~ 2025.02.20",
+      "gpa": "3.91",
+      "location": "강원도 삼척시"
     }
   ],
-  "experience": [
-    {
-      "period": "8개월",
-      "company": "디자인 스튜디오",
-      "term": "2022.06~2023.02",
-      "team": "디자인팀, 주니어 디자이너",
-      "task": "웹/모바일 UI/UX 디자인",
-      "project": {
-        "name": "모바일 앱 리디자인 프로젝트",
-        "term": "2022.08~2023.01",
-        "detail": "사용자 리서치 기반 모바일 앱 UI/UX 개선 및 디자인 시스템 구축"
-      }
-    }
-  ],
+  "experience": [  ],
   "projects": [
     {
-      "title": "포트폴리오 웹사이트 디자인",
-      "description": "개인 포트폴리오 웹사이트의 UI/UX를 디자인했습니다. 모던하고 미니멀한 디자인으로 사용자의 시선을 끌고, 직관적인 네비게이션을 통해 정보를 쉽게 전달할 수 있도록 설계했습니다.",
-      "image": "image/p1.png",
-      "link": "project.html"
+      "title": "사물인식 쓰레기 분리배출 안내 앱 개발",
+      "description": "REST API를 통해 폐기물 이미지 예측 결과를 실시간으로 처리하고 제공하는 백엔드 서버를 구현한 프로젝트입니다.",
+      "image": "image/p2.png",
+      "link": "project2.html"
     }
   ]
 }
